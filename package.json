@@ -1,0 +1,11 @@
+{
+  "name": "xlsx-benchmark",
+  "version": "1.0.0",
+  "main": "benchmark.js",
+  "scripts": {
+    "bench": "node benchmark.js"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
